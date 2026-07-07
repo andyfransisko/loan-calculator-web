@@ -1,0 +1,57 @@
+{
+  "name": "loan-emi-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern loan EMI calculator — monthly payment, total interest, and principal-vs-interest breakdown",
+  "author": "Andy Fransisko",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andyfransisko/loan-calculator-web.git"
+  },
+  "keywords": [
+    "emi",
+    "loan",
+    "calculator",
+    "react",
+    "mui",
+    "chartjs"
+  ],
+  "dependencies": {
+    "@emotion/react": "11.10.5",
+    "@emotion/styled": "11.10.5",
+    "@mui/material": "5.10.17",
+    "chart.js": "4.0.1",
+    "react": "18.2.0",
+    "react-chartjs-2": "5.0.1",
+    "react-dom": "18.2.0",
+    "react-scripts": "5.0.1",
+    "web-vitals": "2.1.4"
+  },
+  "devDependencies": {
+    "serve": "14.2.5"
+  },
+  "scripts": {
+    "dev": "react-scripts start",
+    "build": "react-scripts build",
+    "verify:build": "CI=false react-scripts build",
+    "start": "serve -s build -l tcp://0.0.0.0:3000"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
